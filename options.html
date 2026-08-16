@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Summarize with AI - Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Summarize with AI</h1>
+      <label for="api-key">OpenAI API key</label>
+      <input id="api-key" type="password" placeholder="sk-..." autocomplete="off" />
+      <button id="save">Save</button>
+      <p id="saved-msg" class="saved-msg" hidden>Saved.</p>
+      <p class="hint">
+        Get a key at
+        <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">
+          platform.openai.com/api-keys
+        </a>. Your key is stored locally in your browser and is only sent to
+        OpenAI's API.
+      </p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
